@@ -1,0 +1,20 @@
+{
+ "max_days": 2, "iqr_multiplier": 1.5, "kinds": ["PM","CM"],
+ "order_pattern": "WO-[0-9]{5}", "asset_pattern":"EQ-[0-9]{3}",
+ "rules": {
+ "Required":["Completeness","Hold","Field lead","Supply missing fields from the signed ticket"],
+ "Identifier":["Validity","Hold","Planner","Check order and asset codes"],
+ "Calendar":["Validity","Hold","Field lead","Confirm ISO dates against the ticket"],
+ "Numeric":["Validity","Hold","Field lead","Enter numeric crew hours"],
+ "Positive":["Validity","Hold","Field lead","Verify hours exceed zero"],
+ "Category":["Validity","Hold","Planner","Map to an approved maintenance category"],
+ "Reference":["Consistency","Hold","Asset steward","Reconcile keys with dispatch and asset lists"],
+ "Location":["Consistency","Hold","Asset steward","Confirm site against equipment register"],
+ "Sequence":["Consistency","Hold","Field lead","Verify submission is on or after completion"],
+ "Assignment":["Accuracy","Hold","Planner","Resolve asset discrepancy with dispatch"],
+ "Late":["Timeliness","Review","Coordinator","Review delayed handoff at shift change"],
+ "Outlier":["Plausibility","Review","Field lead","Confirm unusual labour against crew sheet"],
+ "Conflict":["Uniqueness","Hold","Planner","Compare versions and authorize one replacement"],
+ "Replay":["Uniqueness","Suppress","Coordinator","Retain earliest identical copy only"]
+ }
+}

@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maintenance | Work order quality</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:#142f42;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header>div{max-width:1170px;margin:auto;padding:24px}header{background:#102f42;color:white}header>div,.line,.tools,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header b,small{letter-spacing:1.5px;font-size:11px;font-weight:700;text-transform:uppercase}header b{color:#8de2cf}a{color:inherit}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-1.4px;margin:0}h2{font-size:18px;margin:0 0 8px}p{color:#526877;margin:4px 0 14px}button,select,input{font:inherit;border:1px solid #cdd9dd;border-radius:6px;padding:8px 12px;background:white;color:inherit;cursor:pointer}button:hover,button.active,tr:hover{background:#eaf6f2}nav{justify-content:start;margin:17px 0}nav button{flex:1;text-align:left;padding:15px 18px;border-top:4px solid var(--c)}nav b{font-size:28px;display:block}nav button.active{box-shadow:0 0 0 2px #11695e}section,article{background:white;border-radius:10px;border:1px solid #dce5e7;padding:20px;min-width:0}.pair{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin-bottom:16px}.bar{display:grid;grid-template-columns:110px 1fr 58px;align-items:center;gap:10px;margin-top:6px;font-size:13px}.track{background:#edf2f4;height:10px;position:relative;border-radius:2px}.track i{display:block;background:#008578;height:100%;border-radius:2px}.track span{position:absolute;height:16px;top:-3px;border-left:3px solid #17374e}.bar b{text-align:right}.muted,footer{color:#516778;font-size:12px}.tools{justify-content:start;margin:14px 0}#download{background:#00695f;color:white;border:none}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}td,th{padding:10px;border-bottom:1px solid #e6eded}th{background:#f4f7f8;font-size:12px}td button{padding:3px 9px;color:#016b60;font-weight:bold}dialog{border:none;border-radius:12px;color:inherit;width:min(540px,94vw);padding:25px}dialog::backdrop{background:#102f4299}footer{padding:22px 0}#pages{margin-top:15px}#detail p{overflow-wrap:anywhere}#detail b{color:#14354a}hr{border:0;border-top:1px solid #dae6e8;margin:17px 0}
+@media(max-width:740px){.pair{grid-template-columns:1fr}main,header>div{padding:14px}nav button{flex:1 1 28%;padding:9px}nav b{font-size:21px}section,article{padding:14px}.tools>*{max-width:100%}.bar{grid-template-columns:91px 1fr 51px}}
+</style>
+<header><div><b>◩ &nbsp; FIELD OPERATIONS &nbsp; / &nbsp; INFORMATION MANAGEMENT</b><span>Synthetic pilot &nbsp; · &nbsp; Jul – Nov 2026</span></div></header>
+<main><div class="line"><h1>Work order quality</h1><div id="links"><a href="brief.pdf">Executive brief ↗</a> &nbsp; <a href="quality.xlsx">Excel report ↓</a></div></div>
+<p id="scope"></p><nav id="cards"></nav>
+<div class="pair"><article><div class="line"><h2>Quality before exclusions</h2><strong id="score"></strong></div>
+<p class="muted">Dark marker = raw &nbsp; · &nbsp; Teal bar = normalized &nbsp; · &nbsp; 0–100%</p><div id="bars"></div>
+<details><summary>How the score works</summary>Equal mean of seven pass rates. Accuracy checks assigned equipment only for linked orders. Other rates count all submissions without a flag in that dimension. Hover for counts. Normalization can uncover conflicts.</details></article>
+<article><h2>Late submissions by source</h2><p>More than __DAYS__ days after completion, excluding identical repeats.</p><div id="late"></div><hr><strong>Handover priority</strong><p id="tip"></p><span class="muted">Delays are simulated. Conflicting versions count separately.</span></article></div>
+<section><div class="line"><h2>Submission register</h2><button id="download">Export selection ↓</button></div>
+<div class="muted">Select a decision above to filter this register. Open an order to see its source, changes and assigned actions.</div>
+<div class="tools"><input id="search" aria-label="Find order or asset" placeholder="Order, asset or source"><select id="owner" aria-label="Owner"></select><select id="rule" aria-label="Rule"></select><select id="channel" aria-label="Channel"><option value="">Both sources</option><option>field.csv</option><option>office.xlsx</option></select><button id="reset">Reset</button></div>
+<div class="scroll"><table><thead><tr><th>Order ID</th><th>Asset</th><th>Site</th><th>Source row</th><th>Decision</th><th>Checks flagged</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="line" id="pages"><span id="count" aria-live="polite"></span><div><button id="prev">Previous</button> <button id="next">Next</button></div></div></section>
+<footer>Abansam Mammarappalli &nbsp; / &nbsp; Independent simulation &nbsp; · &nbsp; No employer or client data</footer></main>
+<dialog id="drawer"><form method="dialog"><button style="float:right">Close ×</button></form><div id="detail"></div></dialog>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-CA'),pct=x=>(100*x).toFixed(2)+'%';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const group=list=>{let m=new Map();for(let e of list){if(!m.has(e.source))m.set(e.source,[]);m.get(e.source).push(e)}return m}
+const events=group(data.exceptions),changes=group(data.audit),all=data.records;
+const flags=r=>events.get(r.source)||[];
+let mode='Follow-up',page=0,subset=[];
+function fits(r,m){return m==='All'||r.decision===m||(m==='Follow-up'&&['Hold','Review'].includes(r.decision))}
+$('scope').textContent=fmt(all.length)+' submissions  ·  '+fmt(data.audit.length)+' field edits  ·  '+fmt(data.exceptions.length)+' flags after normalization'
+for(let [m,c] of Object.entries({'All':'#183549','Release':'#008578','Hold':'#b75238','Review':'#ce9026','Suppress':'#7e8499','Follow-up':'#226c85'})){
+ let b=document.createElement('button');b.style.setProperty('--c',c);b.dataset.mode=m;b.innerHTML=m+'<b>'+fmt(all.filter(r=>fits(r,m)).length)+'</b>';b.onclick=()=>{mode=m;refresh()};$('cards').append(b)
+}
+const mean=k=>pct(data.scores.reduce((a,x)=>a+x[k],0)/data.scores.length);
+$('score').textContent=mean('raw')+' → '+mean('clean')
+for(let s of data.scores)$('bars').innerHTML+='<div class="bar" title="Raw '+s.raw_pass+'/'+s.raw_base+' · Normalized '+s.clean_pass+'/'+s.clean_base+'">'+esc(s.dimension)+'<div class="track"><i style="width:'+100*s.clean+'%"></i><span style="left:'+100*s.raw+'%"></span></div><b>'+pct(s.clean)+'</b></div>'
+for(let s of data.handoffs)$('late').innerHTML+='<div class="bar">'+esc(s.channel)+'<div class="track"><i style="width:'+s.late_pct+'%"></i></div><b>'+s.late_pct.toFixed(2)+'%</b></div><div class="muted">'+s.delayed+' late / '+fmt(s.submissions)+' submissions</div>'
+$('tip').textContent='Check upload timing for '+[...data.handoffs].sort((a,b)=>b.late_pct-a.late_pct)[0].channel+' first. Compare the late rate after the next shift cycle.'
+for(let id of ['owner','rule']){let el=$(id);el.add(new Option('All '+id+'s',''));for(let s of [...new Set(data.exceptions.map(e=>e[id]))].sort())el.add(new Option(s,s))}
+function show(r){
+ $('detail').innerHTML='<h2>'+esc(r.order_id)+'</h2>'+Object.entries(r).map(([k,v])=>esc(k)+' &nbsp; <b>'+esc(v||'—')+'</b>').join('<br>')+'<hr><h2>Actions</h2>'+(flags(r).map(e=>'<p><b>'+esc(e.rule+' · '+e.owner)+'</b><br>'+esc(e.action)+'</p>').join('')||'Passed all checks.')+'<hr><h2>Formatting history</h2>'+((changes.get(r.source)||[]).map(a=>'<p>'+esc(a.field)+' <code>'+esc(JSON.stringify(a.original)+' → '+JSON.stringify(a.replacement))+'</code></p>').join('')||'Unchanged.')
+ $('drawer').showModal()
+}
+function refresh(){
+ page=0
+ for(let b of $('cards').children)b.classList.toggle('active',b.dataset.mode===mode)
+ let o=$('owner').value,k=$('rule').value,q=$('search').value.trim().toLowerCase()
+ subset=all.filter(r=>fits(r,mode)&&r.source.startsWith($('channel').value)&&[r.order_id,r.asset,r.source].join(' ').toLowerCase().includes(q)&&((!o&&!k)||flags(r).some(e=>(!o||e.owner===o)&&(!k||e.rule===k))))
+ paint()
+}
+function paint(){
+ $('rows').replaceChildren()
+ for(let r of subset.slice(page*10,page*10+10)){
+ let row=$('rows').insertRow(),b=document.createElement('button');b.textContent=r.order_id||'Missing';b.onclick=()=>show(r);row.insertCell().append(b)
+ for(let x of [r.asset,r.site,r.source,r.decision,flags(r).map(e=>e.rule).join(', ')||'—'])row.insertCell().textContent=x
+ }
+ $('prev').disabled=!page;$('next').disabled=page*10+10>=subset.length;$('download').disabled=!subset.length
+ $('count').textContent=subset.length?(page*10+1)+'–'+Math.min(page*10+10,subset.length)+' of '+fmt(subset.length):'No matching rows. Reset or change the decision.'
+}
+for(let id of ['search','owner','rule','channel'])$(id).oninput=refresh
+$('prev').onclick=()=>{page--;paint()};$('next').onclick=()=>{page++;paint()}
+$('reset').onclick=()=>{for(let id of ['search','owner','rule','channel'])$(id).value='';mode='All';refresh()}
+$('download').onclick=()=>{
+ let csv=[Object.keys(all[0]).concat(['rules','owners','actions']),...subset.map(r=>Object.values(r).concat(['rule','owner','action'].map(k=>flags(r).map(e=>e[k]).join(' | '))))].map(row=>row.map(x=>'"'+(/^[=+@-]/.test(x)?"'":"")+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='selection.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+refresh()
+</script></html>

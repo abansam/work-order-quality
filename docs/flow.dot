@@ -1,0 +1,19 @@
+digraph work {
+ graph [rankdir=TB, bgcolor="#F6F8FA", pad=0.35, nodesep=0.30, ranksep=0.4]
+ node [shape=box style="filled,rounded" fontname="Helvetica" fontsize=12 color="#C0D2DB" fillcolor=white fontcolor="#15344A" margin="0.21,0.14"]
+ edge [color="#668599" arrowsize=0.68]
+ a [label="Field CSV + office Excel\nSource row retained"]
+ b [label="Asset register + dispatch\nApproved assignments"]
+ c [label="Schema checks + raw assessment"]
+ d [label="Normalize identifiers and categories\nLog each changed field"]
+ e [label="Reapply rules and reconcile in SQLite" fillcolor="#13344B" fontcolor=white]
+ f [label="Release\nValidated orders" fillcolor="#D3F2EB"]
+ g [label="Hold or review\nSteward queue" fillcolor="#FBEADD"]
+ h [label="Suppress\nIdentical repeats"]
+ i [label="Decision record + exception history\nExcel   /   HTML   /   PDF   /   CSV"]
+ a -> c
+ b -> c
+ c -> d -> e
+ e -> {f g h}
+ {f g h} -> i
+}

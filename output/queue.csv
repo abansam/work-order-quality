@@ -1,0 +1,916 @@
+source,order_id,asset,site,kind,completed,submitted,crew_hours,decision,first_owner,first_check,action
+field.csv:10,WO-00016,EQ-037,Vale,CM,2026-02-30,2026-08-22,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1000,WO-01996,EQ-031,Vale,PM,2026-09-24,2026-09-26,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1002,WO-02000,EQ-037,Pine,,2026-10-08,2026-10-09,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1003,WO-02002,EQ-030,Pine,PM,2026-10-29,2026-10-29,3,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:1008,WO-02012,EQ-062,Ridge,,2026-09-02,2026-09-03,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:101,WO-00198,EQ-040,Vale,PM,2026-02-30,2026-07-21,6,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1011,WO-02018,EQ-058,Pine,CM,2026-08-09,2026-08-09,9,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1017,WO-02030,EQ-082,Vale,PM,2026-07-07,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1019,WO-02034,EQ-060,Pine,XX,2026-10-09,2026-10-09,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:102,WO-00200,EQ-065,Ridge,CM,2026-09-24,2026-09-25,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1022,X2040,EQ-029,Ridge,CM,2026-09-16,2026-09-17,6,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1023,WO-02042,EQ-038,Vale,PM,2026-10-03,2026-10-04,36,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1028,X2052,EQ-036,Pine,PM,2026-08-11,2026-08-11,8,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1035,WO-02066,EQ-054,Pine,,2026-10-30,2026-10-30,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1037,WO-02070,EQ-028,Vale,CM,2026-09-01,2026-09-02,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:104,WO-00204,EQ-011,Ridge,XX,2026-11-22,2026-11-23,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1045,WO-02086,EQ-999,Pine,PM,2026-02-30,2026-11-14,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1050,WO-02096,EQ-049,Vale,PM,2026-10-12,2026-10-13,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1051,WO-02098,EQ-027,Pine,CM,2026-07-09,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1052,WO-02100,EQ-073,Vale,PM,2026-08-22,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1056,WO-02108,EQ-087,Pine,CM,2026-10-08,2026-10-08,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1058,WO-02112,EQ-053,Ridge,PM,2026-02-30,2026-07-11,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1064,WO-02124,EQ-008,Ridge,PM,2026-07-04,2026-07-04,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1065,WO-02126,EQ-072,Pine,CM,2026-09-23,2026-09-29,2,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1076,WO-02148,EQ-020,Ridge,PM,2026-11-18,2026-11-19,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1077,WO-02150,EQ-001,Vale,CM,2026-07-05,2026-07-07,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1078,WO-02152,EQ-999,Pine,CM,2026-10-19,2026-10-20,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1093,WO-02182,EQ-016,Pine,PM,2026-08-24,2026-08-24,8,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1094,WO-02184,EQ-081,Pine,CM,2026-11-01,2026-11-02,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1095,WO-02186,EQ-057,Pine,CM,2026-10-21,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1098,WO-02192,EQ-079,Vale,CM,2026-02-30,2026-07-29,3,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1104,WO-02204,EQ-000,Pine,PM,2026-09-27,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1105,WO-02206,EQ-053,Ridge,PM,2026-08-09,2026-08-10,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1106,WO-02208,EQ-064,Pine,PM,2026-07-06,2026-07-08,0,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1109,X2214,EQ-049,Vale,PM,2026-10-25,2026-10-25,0,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1112,WO-02220,EQ-050,Vale,PM,2026-09-29,2026-10-01,9,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1114,X2224,EQ-062,Ridge,CM,2026-08-29,2026-08-30,4,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1126,WO-02248,EQ-046,Vale,CM,2026-11-14,2026-11-20,6,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1128,WO-02252,EQ-056,Ridge,PM,2026-11-19,2026-11-25,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1131,WO-02258,EQ-014,Ridge,PM,2026-09-29,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1134,WO-02264,EQ-051,Pine,PM,2026-07-20,2026-07-22,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1138,WO-02272,EQ-080,Ridge,PM,2026-08-14,2026-08-16,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1144,WO-02284,EQ-021,Vale,PM,2026-07-30,2026-08-01,7,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1145,WO-02286,EQ-060,Pine,,2026-08-16,2026-08-16,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:115,WO-00226,EQ-051,Pine,XX,2026-08-20,2026-08-21,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1151,WO-02298,EQ-999,Ridge,PM,2026-08-08,2026-08-10,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1153,WO-02302,EQ-012,Pine,PM,2026-11-12,2026-11-18,8,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1161,WO-02318,EQ-028,Vale,PM,2026-08-05,2026-08-05,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1166,WO-02328,EQ-073,Vale,,2026-08-31,2026-09-02,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1174,WO-02344,EQ-047,Ridge,PM,2026-08-28,2026-08-30,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1175,WO-02346,EQ-054,Pine,,2026-10-11,2026-10-13,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:118,WO-00232,EQ-021,Pine,,2026-11-06,2026-11-08,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1190,WO-02376,EQ-999,Vale,CM,2026-11-03,2026-11-05,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:120,WO-00236,EQ-078,Pine,CM,2026-08-18,2026-08-18,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1205,WO-02406,EQ-088,Vale,PM,2026-10-07,2026-10-13,8,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1206,WO-02408,EQ-006,Pine,PM,2026-11-10,2026-11-10,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1215,X2426,EQ-024,Pine,PM,2026-08-04,2026-08-05,4,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1216,WO-02428,EQ-008,Ridge,PM,2026-10-21,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:122,WO-00240,EQ-020,Ridge,CM,2026-07-19,2026-07-25,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1225,WO-02446,EQ-047,Ridge,,2026-08-22,2026-08-23,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1226,WO-02448,EQ-009,Pine,XX,2026-09-23,2026-09-25,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1230,WO-02456,EQ-073,Vale,,2026-10-29,2026-10-29,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1235,WO-02466,EQ-087,Pine,CM,2026-09-02,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1236,WO-02468,EQ-999,Vale,PM,2026-10-13,2026-10-14,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:124,WO-00244,EQ-012,Pine,CM,2026-08-29,2026-08-30,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1243,WO-02482,EQ-058,Vale,PM,2026-07-09,2026-07-15,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:125,WO-00246,EQ-030,Pine,PM,2026-08-17,2026-08-19,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1250,WO-02496,EQ-067,Vale,CM,2026-07-07,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1255,WO-02506,EQ-024,Pine,CM,2026-02-30,2026-08-06,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1256,WO-02508,EQ-022,Vale,PM,2026-07-26,2026-07-26,2,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:1259,WO-02514,EQ-017,Ridge,,2026-07-11,2026-07-11,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1262,WO-02520,EQ-083,Ridge,CM,2026-10-18,2026-10-18,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1269,WO-02534,EQ-049,Vale,XX,2026-08-30,2026-08-31,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:127,WO-00250,EQ-076,Vale,,2026-10-29,2026-10-30,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1271,WO-02538,EQ-032,Ridge,PM,2026-08-16,2026-05-01,9,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1279,WO-02554,EQ-037,Vale,PM,2026-08-15,2026-08-21,6,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1280,WO-02556,EQ-076,Vale,PM,2026-08-05,2026-08-07,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1282,WO-02560,EQ-064,Vale,,2026-02-30,2026-07-21,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1284,WO-02564,EQ-003,Pine,CM,2026-10-15,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1286,WO-02568,EQ-082,Vale,CM,2026-09-01,2026-09-02,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1288,WO-02572,EQ-086,Ridge,,2026-02-30,2026-11-14,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1291,WO-02578,EQ-050,Ridge,,2026-09-30,2026-10-01,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1293,WO-02582,EQ-063,Pine,PM,2026-08-03,2026-08-05,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1296,WO-02588,EQ-089,Ridge,PM,2026-02-30,2026-05-01,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1300,WO-02596,EQ-012,Pine,CM,2026-09-10,2026-09-11,n/a,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1301,X2598,EQ-042,Pine,PM,2026-08-07,2026-08-07,6,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1304,X2604,EQ-014,Ridge,PM,2026-09-14,2026-09-14,9,Hold,Planner,Identifier,Check order and asset codes
+field.csv:1306,WO-02608,EQ-020,Ridge,CM,2026-02-30,2026-07-30,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1308,WO-02612,EQ-000,Pine,CM,2026-08-15,2026-08-16,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1310,WO-02616,EQ-059,Ridge,,2026-10-29,2026-10-29,0,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1313,WO-02622,EQ-999,Ridge,CM,2026-10-15,2026-10-17,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1316,WO-02628,EQ-075,Pine,PM,2026-07-09,2026-07-11,2,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:1320,WO-02636,EQ-025,Vale,PM,2026-08-14,2026-08-20,5,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1323,WO-02642,EQ-086,Ridge,CM,2026-10-23,2026-10-25,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1329,WO-02654,EQ-067,Vale,CM,2026-08-08,2026-08-10,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1335,WO-02666,EQ-086,Vale,PM,2026-07-19,2026-05-01,6,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1340,WO-02676,EQ-017,Ridge,,2026-08-20,2026-08-22,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1341,WO-02678,EQ-999,Vale,PM,2026-10-15,2026-10-17,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1343,WO-02682,EQ-034,Vale,CM,2026-10-07,2026-10-09,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1346,WO-02688,EQ-044,Ridge,CM,2026-08-31,2026-09-01,9,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:1347,WO-02690,EQ-999,Vale,PM,2026-11-12,2026-11-13,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1349,WO-02694,EQ-046,Vale,,2026-11-07,2026-11-09,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1353,WO-02702,EQ-032,Ridge,CM,2026-07-09,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1362,WO-02720,EQ-077,Ridge,CM,2026-09-13,2026-09-14,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1363,WO-02722,EQ-077,Ridge,CM,2026-08-31,2026-09-02,5,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:1370,WO-02736,EQ-078,Pine,XX,2026-08-09,2026-08-10,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1372,WO-02740,EQ-001,Vale,PM,2026-11-17,2026-11-18,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1376,WO-02748,EQ-020,Ridge,,2026-08-17,2026-08-19,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1379,WO-02754,EQ-055,Vale,CM,2026-11-08,2026-11-14,3,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1382,WO-02760,EQ-024,Pine,CM,2026-10-04,2026-10-06,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1384,WO-02764,EQ-086,Ridge,CM,2026-09-23,2026-09-23,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1386,WO-02768,EQ-031,Vale,PM,2026-02-30,2026-08-17,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1388,WO-02772,EQ-049,Vale,CM,2026-08-20,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:139,WO-00274,EQ-027,Pine,,2026-10-19,2026-10-21,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1393,WO-02782,EQ-062,Ridge,CM,2026-10-27,2026-10-29,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1395,WO-02786,EQ-076,Vale,,2026-07-20,2026-07-21,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1396,WO-02788,EQ-999,Pine,PM,2026-11-12,2026-11-12,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:140,WO-00276,EQ-080,Ridge,,2026-07-02,2026-07-02,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1400,WO-02796,EQ-086,Vale,PM,2026-10-29,2026-10-31,6,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1403,WO-02802,EQ-017,Ridge,CM,2026-10-29,2026-05-01,9,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1404,WO-02804,EQ-079,Vale,CM,2026-10-04,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1406,WO-02808,EQ-055,Vale,CM,2026-11-07,2026-11-08,9,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:141,WO-00278,EQ-027,Pine,CM,2026-07-25,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1418,WO-02832,EQ-048,Pine,,2026-09-25,2026-09-26,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1424,WO-02844,EQ-008,Ridge,CM,2026-11-10,2026-11-10,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1431,WO-02858,EQ-046,Vale,XX,2026-07-13,2026-07-14,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1434,WO-02864,EQ-041,Ridge,CM,2026-08-26,2026-08-28,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1437,WO-02870,EQ-011,Ridge,CM,2026-02-30,2026-08-04,36,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:1446,WO-02888,EQ-039,Pine,CM,2026-07-23,2026-07-23,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1451,WO-02898,EQ-027,Pine,CM,2026-07-22,2026-07-24,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:1452,WO-02900,EQ-084,Pine,CM,2026-09-16,2026-09-16,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1457,WO-02910,EQ-037,Vale,CM,2026-11-03,2026-11-04,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:1460,WO-02916,EQ-074,Ridge,CM,2026-07-09,2026-07-15,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1461,WO-02918,EQ-043,Vale,CM,2026-10-19,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:1462,WO-02920,EQ-067,Pine,CM,2026-08-19,2026-08-20,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1464,WO-02924,EQ-999,Ridge,PM,2026-10-05,2026-10-06,0,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1465,WO-02926,EQ-030,Pine,,2026-10-31,2026-10-31,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1468,WO-02932,EQ-088,Vale,XX,2026-11-19,2026-11-21,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:147,WO-00290,EQ-053,Ridge,,2026-07-20,2026-07-20,n/a,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1474,WO-02944,EQ-070,Vale,CM,2026-07-16,2026-05-01,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:1478,WO-02952,EQ-061,Vale,CM,2026-09-04,2026-09-10,4,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1483,WO-02962,EQ-037,Vale,,2026-11-18,2026-11-20,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1487,WO-02970,EQ-030,Pine,,2026-11-13,2026-11-13,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1490,WO-02976,EQ-043,Vale,,2026-10-03,2026-10-05,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1492,WO-02980,EQ-006,Pine,,2026-08-12,2026-08-12,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:1493,WO-02982,EQ-010,Pine,PM,2026-07-01,2026-07-03,8,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:1494,WO-02984,EQ-999,Ridge,PM,2026-11-22,2026-05-01,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:1499,WO-02994,EQ-076,Vale,PM,2026-10-05,2026-10-11,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:1501,WO-02998,EQ-010,Vale,CM,2026-08-09,2026-08-09,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:153,WO-00302,EQ-008,Ridge,PM,2026-09-03,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:154,WO-00304,EQ-068,Ridge,CM,2026-09-28,2026-09-30,4,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:155,X306,EQ-020,Ridge,,2026-10-23,2026-10-23,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:158,WO-00312,EQ-019,Vale,CM,2026-07-01,2026-07-03,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:16,WO-00028,EQ-001,Vale,XX,2026-07-08,2026-07-09,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:160,WO-00316,EQ-026,Vale,PM,2026-11-18,2026-11-19,5,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:163,WO-00322,EQ-013,Vale,CM,2026-02-30,2026-11-17,8,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:165,WO-00326,EQ-028,Vale,PM,2026-08-09,2026-08-10,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:167,WO-00330,EQ-026,Ridge,PM,2026-09-11,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:172,WO-00340,EQ-010,Vale,,2026-07-02,2026-07-03,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:175,WO-00346,EQ-066,Pine,CM,2026-08-19,2026-08-19,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:177,WO-00350,EQ-085,Vale,CM,2026-09-27,2026-09-27,9,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:178,WO-00352,EQ-013,Vale,XX,2026-11-12,2026-11-13,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:179,WO-00354,EQ-039,Pine,PM,2026-11-05,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:183,WO-00362,EQ-055,Vale,CM,2026-07-28,2026-08-03,6,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:189,WO-00374,EQ-022,Vale,CM,2026-08-23,2026-08-23,6,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:192,WO-00380,EQ-999,Vale,CM,2026-11-22,2026-11-24,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:193,WO-00382,EQ-043,Pine,PM,2026-08-04,2026-08-06,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:194,WO-00384,EQ-010,Vale,CM,2026-09-28,2026-09-30,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:196,WO-00388,EQ-018,Pine,XX,2026-07-19,2026-07-19,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:198,WO-00392,EQ-999,Ridge,PM,2026-11-16,2026-11-18,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:2,WO-00000,EQ-027,Pine,CM,2026-07-04,2026-07-05,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:201,WO-00398,EQ-038,Ridge,PM,2026-08-10,2026-08-16,3,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:206,WO-00408,EQ-024,Pine,XX,2026-09-21,2026-05-01,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:207,WO-00410,EQ-030,Pine,,2026-10-09,2026-10-11,36,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:211,X418,EQ-052,Vale,,2026-11-04,2026-11-06,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:218,WO-00432,EQ-036,Pine,PM,2026-08-16,2026-08-18,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:22,WO-00040,EQ-044,Ridge,PM,2026-10-14,2026-10-16,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:223,WO-00442,EQ-079,Vale,,2026-08-26,2026-08-26,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:233,WO-00462,EQ-032,Ridge,CM,2026-07-13,2026-07-14,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:234,WO-00464,EQ-053,Ridge,XX,2026-08-17,2026-08-17,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:235,WO-00466,EQ-012,Pine,XX,2026-07-25,2026-07-25,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:239,WO-00474,EQ-081,Vale,CM,2026-10-10,2026-10-11,6,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:244,WO-00484,EQ-008,Ridge,PM,2026-02-30,2026-08-18,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:247,WO-00490,EQ-074,Ridge,CM,2026-11-08,2026-11-10,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:258,WO-00512,EQ-011,Ridge,CM,2026-10-20,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:259,WO-00514,EQ-073,Vale,XX,2026-08-26,2026-08-28,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:26,WO-00048,EQ-082,Vale,PM,2026-07-21,2026-07-21,3,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:265,WO-00526,EQ-043,Vale,XX,2026-07-27,2026-07-27,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:269,WO-00534,EQ-020,Ridge,CM,2026-02-30,2026-08-26,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:27,WO-00050,EQ-035,Ridge,CM,2026-10-05,2026-10-11,4,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:275,WO-00546,EQ-086,Ridge,CM,2026-10-09,2026-05-01,2,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:278,X552,EQ-061,Vale,PM,2026-10-09,2026-10-11,9,Hold,Planner,Identifier,Check order and asset codes
+field.csv:284,WO-00564,EQ-006,Pine,CM,2026-11-16,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:285,WO-00566,EQ-070,Vale,XX,2026-07-05,2026-07-06,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:291,WO-00578,EQ-005,Ridge,XX,2026-11-06,2026-11-08,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:296,WO-00588,EQ-065,Ridge,PM,2026-08-25,2026-08-25,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:301,WO-00598,EQ-059,Ridge,PM,2026-11-14,2026-11-15,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:304,WO-00604,EQ-012,Pine,,2026-10-02,2026-10-02,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:305,X606,EQ-037,Vale,CM,2026-10-08,2026-10-08,6,Hold,Planner,Identifier,Check order and asset codes
+field.csv:306,WO-00608,EQ-045,Pine,,2026-09-05,2026-09-07,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:310,WO-00616,EQ-063,Pine,CM,2026-09-09,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:311,WO-00618,EQ-032,Ridge,,2026-10-16,2026-10-16,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:312,X620,EQ-051,Pine,PM,2026-09-01,2026-09-01,4,Hold,Planner,Identifier,Check order and asset codes
+field.csv:316,WO-00628,EQ-010,Vale,PM,2026-09-19,2026-09-19,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:321,WO-00638,EQ-026,Ridge,,2026-07-19,2026-07-20,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:327,WO-00650,EQ-007,Vale,CM,2026-07-10,2026-07-11,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:330,WO-00656,EQ-054,Pine,CM,2026-08-30,2026-08-30,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:341,WO-00678,EQ-020,Ridge,CM,2026-08-17,2026-08-23,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:343,WO-00682,EQ-072,Vale,PM,2026-10-07,2026-10-08,3,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:345,WO-00686,EQ-004,Vale,,2026-10-22,2026-10-22,n/a,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:346,X688,EQ-076,Vale,CM,2026-07-17,2026-07-17,36,Hold,Planner,Identifier,Check order and asset codes
+field.csv:348,WO-00692,EQ-074,Ridge,CM,2026-02-30,2026-07-19,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:358,WO-00712,EQ-008,Ridge,PM,2026-09-10,2026-09-16,4,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:365,WO-00726,EQ-082,Vale,,2026-08-01,2026-08-01,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:367,WO-00730,EQ-035,Ridge,CM,2026-10-05,2026-10-06,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:372,WO-00740,EQ-070,Pine,CM,2026-10-30,2026-11-05,7,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:380,WO-00756,EQ-046,Pine,PM,2026-09-28,2026-09-29,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:383,WO-00762,EQ-045,Pine,CM,2026-09-05,2026-09-06,4,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:384,WO-00764,EQ-011,Vale,PM,2026-10-25,2026-10-26,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:388,WO-00772,EQ-016,Vale,CM,2026-08-17,2026-08-19,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:39,WO-00074,EQ-078,Pine,PM,2026-08-14,2026-08-20,3,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:390,WO-00776,EQ-030,Pine,CM,2026-08-19,2026-08-20,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:393,WO-00782,EQ-062,Ridge,CM,2026-10-18,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:396,WO-00788,EQ-036,Pine,PM,2026-07-29,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:398,WO-00792,EQ-048,Pine,CM,2026-10-24,2026-10-25,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:399,WO-00794,EQ-055,Vale,,2026-10-23,2026-10-23,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:400,WO-00796,EQ-007,Vale,PM,2026-09-15,2026-09-16,n/a,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:401,WO-00798,EQ-042,Pine,CM,2026-11-16,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:405,WO-00806,EQ-051,Vale,CM,2026-11-09,2026-11-10,2,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:406,WO-00808,EQ-999,Ridge,PM,2026-07-16,2026-07-18,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:407,WO-00810,EQ-055,Pine,PM,2026-08-05,2026-08-05,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:41,WO-00078,EQ-007,Vale,CM,2026-09-11,2026-09-12,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:410,WO-00816,EQ-082,Vale,CM,2026-02-30,2026-10-24,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:413,WO-00822,EQ-999,Ridge,CM,2026-11-18,2026-11-19,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:414,WO-00824,EQ-024,Pine,PM,2026-10-18,2026-10-19,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:415,WO-00826,EQ-013,Vale,XX,2026-07-26,2026-07-27,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:421,WO-00838,EQ-064,Vale,CM,2026-09-18,2026-09-20,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:43,WO-00082,EQ-085,Vale,CM,2026-10-12,2026-10-14,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:437,WO-00870,EQ-047,Ridge,PM,2026-11-14,2026-11-14,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:440,WO-00876,EQ-033,Pine,CM,2026-10-26,2026-10-27,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:441,WO-00878,EQ-073,Vale,CM,2026-09-02,2026-09-04,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:442,WO-00880,EQ-026,Ridge,PM,2026-02-30,2026-08-11,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:443,WO-00882,EQ-084,Pine,PM,2026-07-08,2026-07-14,6,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:444,WO-00884,EQ-046,Vale,PM,2026-08-08,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:445,WO-00886,EQ-038,Vale,XX,2026-10-04,2026-10-06,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:446,WO-00888,EQ-051,Pine,CM,2026-09-26,2026-10-02,6,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:447,WO-00890,EQ-046,Vale,PM,2026-10-28,2026-10-30,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:45,WO-00086,EQ-999,Pine,PM,2026-08-27,2026-08-27,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:451,WO-00898,EQ-999,Ridge,PM,2026-07-22,2026-07-22,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:456,WO-00908,EQ-083,Ridge,,2026-10-28,2026-10-28,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:46,WO-00088,EQ-075,Vale,PM,2026-09-22,2026-09-24,8,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:460,WO-00916,EQ-087,Pine,PM,2026-08-19,2026-08-19,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:465,WO-00926,EQ-044,Ridge,CM,2026-08-18,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:477,WO-00950,EQ-081,Pine,PM,2026-02-30,2026-09-06,8,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:478,WO-00952,EQ-070,Pine,PM,2026-11-01,2026-11-03,2,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:480,WO-00956,EQ-022,Pine,CM,2026-09-30,2026-10-02,7,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:485,WO-00966,EQ-026,Ridge,,2026-11-15,2026-11-15,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:49,WO-00094,EQ-081,Pine,CM,2026-10-02,2026-10-03,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:493,WO-00982,EQ-047,Ridge,PM,2026-02-30,2026-08-31,3,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:498,WO-00992,EQ-040,Pine,CM,2026-07-05,2026-07-06,7,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:50,WO-00096,EQ-999,Pine,PM,2026-10-28,2026-10-28,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:500,WO-00996,EQ-002,Ridge,PM,2026-08-02,2026-08-08,9,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:503,WO-01002,EQ-013,Pine,CM,2026-08-29,2026-08-31,2,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:510,WO-01016,EQ-063,Pine,PM,2026-08-23,2026-08-24,4,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:512,WO-01020,EQ-080,Ridge,PM,2026-09-21,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:514,WO-01024,EQ-063,Pine,CM,2026-08-25,2026-08-31,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:52,WO-00100,EQ-077,Ridge,XX,2026-08-12,2026-08-14,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:530,WO-01056,EQ-049,Vale,,2026-07-08,2026-07-10,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:532,X1060,EQ-015,Pine,,2026-08-02,2026-08-03,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:533,WO-01062,EQ-038,Ridge,CM,2026-09-04,2026-09-05,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:535,WO-01066,EQ-071,Ridge,,2026-11-14,2026-11-16,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:536,WO-01068,EQ-014,Ridge,CM,2026-10-15,2026-10-21,4,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:537,WO-01070,EQ-039,Pine,XX,2026-09-08,2026-09-10,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:545,WO-01086,EQ-079,Vale,,2026-09-05,2026-09-06,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:546,WO-01088,EQ-016,Vale,PM,2026-08-21,2026-08-22,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:547,WO-01090,EQ-055,Vale,XX,2026-08-13,2026-08-15,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:548,WO-01092,EQ-016,Vale,CM,2026-07-16,2026-07-18,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:555,WO-01106,EQ-039,Pine,CM,2026-07-26,2026-07-26,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:561,WO-01118,EQ-063,Vale,CM,2026-07-24,2026-07-25,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:57,WO-00110,EQ-081,Vale,PM,2026-09-09,2026-09-10,8,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:573,WO-01142,EQ-036,Pine,PM,2026-11-20,2026-11-20,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:574,WO-01144,EQ-999,Ridge,CM,2026-10-05,2026-10-05,0,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:575,WO-01146,EQ-083,Ridge,PM,2026-10-16,2026-10-16,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:579,WO-01154,EQ-021,Pine,CM,2026-07-31,2026-08-02,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:58,WO-00112,EQ-018,Vale,PM,2026-08-04,2026-08-06,3,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:581,WO-01158,EQ-053,Ridge,PM,2026-10-11,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:584,X1164,EQ-042,Pine,PM,2026-08-21,2026-08-21,5,Hold,Planner,Identifier,Check order and asset codes
+field.csv:585,WO-01166,EQ-078,Pine,PM,2026-11-16,2026-11-22,3,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:59,WO-00114,EQ-020,Ridge,PM,2026-11-04,2026-11-10,8,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:597,WO-01190,EQ-013,Vale,,2026-08-16,2026-08-16,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:599,WO-01194,EQ-038,Ridge,PM,2026-10-29,2026-10-30,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:60,WO-00116,EQ-068,Ridge,CM,2026-08-09,2026-08-09,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:604,WO-01204,EQ-020,Ridge,,2026-09-24,2026-09-25,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:608,WO-01212,EQ-002,Ridge,,2026-07-11,2026-07-12,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:61,WO-00118,EQ-037,Vale,CM,2026-08-05,2026-05-01,2,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:610,WO-01216,EQ-047,Ridge,CM,2026-09-22,2026-09-24,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:619,WO-01234,EQ-054,Pine,PM,2026-09-13,2026-09-15,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:622,WO-01240,EQ-070,Vale,CM,2026-07-23,2026-07-29,2,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:623,X1242,EQ-072,Pine,PM,2026-11-01,2026-11-03,3,Hold,Planner,Identifier,Check order and asset codes
+field.csv:627,WO-01250,EQ-059,Ridge,PM,2026-02-30,2026-10-08,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:630,WO-01256,EQ-018,Pine,,2026-09-23,2026-09-24,5,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:635,WO-01266,EQ-043,Vale,PM,2026-09-21,2026-09-27,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:637,WO-01270,EQ-055,Pine,CM,2026-08-27,2026-08-28,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:638,WO-01272,EQ-999,Pine,CM,2026-10-23,2026-10-25,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:639,X1274,EQ-044,Ridge,PM,2026-09-03,2026-09-04,0,Hold,Planner,Identifier,Check order and asset codes
+field.csv:640,WO-01276,EQ-078,Vale,PM,2026-11-08,2026-11-09,3,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:644,WO-01284,EQ-003,Pine,PM,2026-09-01,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:648,WO-01292,EQ-999,Pine,PM,2026-07-30,2026-08-01,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:654,X1304,EQ-061,Vale,PM,2026-08-24,2026-08-24,9,Hold,Planner,Identifier,Check order and asset codes
+field.csv:656,WO-01308,EQ-041,Ridge,CM,2026-09-23,2026-09-25,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:659,WO-01314,EQ-063,Pine,XX,2026-08-10,2026-08-12,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:662,WO-01320,EQ-085,Pine,CM,2026-09-11,2026-09-12,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:664,WO-01324,EQ-010,Vale,PM,2026-08-08,2026-08-08,36,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:665,WO-01326,EQ-014,Ridge,CM,2026-10-16,2026-10-18,4,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:678,WO-01352,EQ-060,Pine,PM,2026-10-02,2026-10-04,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:681,WO-01358,EQ-015,Pine,,2026-09-02,2026-09-04,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:688,WO-01372,EQ-075,Pine,CM,2026-02-30,2026-09-12,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:690,WO-01376,EQ-028,Vale,PM,2026-09-21,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:693,WO-01382,EQ-055,Vale,,2026-07-08,2026-07-10,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:696,WO-01388,EQ-018,Pine,,2026-10-23,2026-10-24,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:701,WO-01398,EQ-078,Pine,CM,2026-10-29,2026-10-31,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:713,WO-01422,EQ-069,Pine,CM,2026-07-26,2026-07-26,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:715,WO-01426,EQ-033,Pine,CM,2026-07-14,2026-07-20,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:718,WO-01432,EQ-999,Vale,CM,2026-09-12,2026-09-13,0,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:721,WO-01438,EQ-054,Pine,,2026-10-01,2026-10-03,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:736,WO-01468,EQ-021,Pine,CM,2026-02-30,2026-07-04,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:754,WO-01504,EQ-034,Pine,PM,2026-10-03,2026-10-04,2,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:758,WO-01512,EQ-041,Vale,PM,2026-07-18,2026-07-19,6,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:761,X1518,EQ-067,Vale,PM,2026-07-03,2026-07-04,9,Hold,Planner,Identifier,Check order and asset codes
+field.csv:769,WO-01534,EQ-031,Vale,CM,2026-09-13,2026-05-01,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:775,WO-01546,EQ-020,Vale,PM,2026-10-22,2026-10-24,4,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:781,WO-01558,EQ-083,Ridge,CM,2026-11-10,2026-11-11,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:784,WO-01564,EQ-032,Ridge,CM,2026-08-21,2026-08-21,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:789,WO-01574,EQ-053,Vale,PM,2026-10-09,2026-10-09,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:797,WO-01590,EQ-031,Vale,,2026-11-03,2026-11-03,0,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:801,WO-01598,EQ-002,Ridge,PM,2026-09-05,2026-09-11,7,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:807,WO-01610,EQ-032,Ridge,,2026-09-25,2026-09-27,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:812,WO-01620,EQ-057,Pine,XX,2026-10-22,2026-10-24,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:822,WO-01640,EQ-041,Vale,PM,2026-09-24,2026-09-26,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:824,WO-01644,EQ-035,Ridge,,2026-09-23,2026-09-24,2,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:828,WO-01652,EQ-082,Pine,PM,2026-10-12,2026-10-14,7,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:832,WO-01660,EQ-079,Vale,PM,2026-08-24,2026-08-25,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:840,WO-01676,EQ-071,Ridge,CM,2026-07-19,2026-07-20,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:853,WO-01702,EQ-084,Pine,PM,2026-07-27,2026-07-27,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:855,WO-01706,EQ-063,Pine,PM,2026-02-30,2026-07-27,2,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+field.csv:857,WO-01710,EQ-059,Ridge,CM,2026-10-17,2026-10-19,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:859,WO-01714,EQ-086,Ridge,CM,2026-09-01,2026-09-07,8,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:86,WO-00168,EQ-025,Vale,PM,2026-10-04,2026-10-06,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:860,X1716,EQ-020,Ridge,PM,2026-08-07,2026-08-08,4,Hold,Planner,Identifier,Check order and asset codes
+field.csv:864,WO-01724,EQ-046,Vale,CM,2026-10-05,2026-10-07,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:873,WO-01742,EQ-071,Ridge,PM,2026-10-26,2026-10-26,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:874,WO-01744,EQ-078,Pine,,2026-09-03,2026-09-04,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:878,WO-01752,EQ-069,Pine,CM,2026-10-07,2026-10-13,5,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:880,WO-01756,EQ-999,Pine,CM,2026-07-08,2026-07-09,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:885,WO-01766,EQ-075,Pine,PM,2026-09-08,2026-09-08,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:888,WO-01772,EQ-060,Pine,CM,2026-11-12,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:892,WO-01780,EQ-011,Ridge,PM,2026-11-04,2026-05-01,2,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:894,WO-01784,EQ-021,Pine,,2026-09-22,2026-09-24,8,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:899,WO-01794,EQ-066,Pine,XX,2026-09-01,2026-09-02,7,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:902,WO-01800,EQ-061,Vale,CM,2026-11-22,2026-11-23,2,Hold,Planner,Conflict,Compare versions and authorize one replacement
+field.csv:903,WO-01802,EQ-048,Pine,CM,2026-10-14,2026-10-14,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:906,WO-01808,EQ-049,Vale,XX,2026-08-04,2026-08-05,3,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:908,WO-01812,EQ-063,Pine,PM,2026-07-12,2026-07-14,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:909,WO-01814,EQ-033,Pine,PM,2026-09-05,2026-09-05,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:91,WO-00178,EQ-083,Ridge,CM,2026-10-06,2026-10-06,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:911,WO-01818,EQ-074,Ridge,,2026-11-14,2026-11-16,9,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:915,WO-01826,EQ-002,Ridge,CM,2026-09-16,2026-05-01,2,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:922,WO-01840,EQ-082,Pine,PM,2026-09-03,2026-09-05,0,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:930,WO-01856,EQ-003,Vale,PM,2026-08-22,2026-08-24,2,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:936,WO-01868,EQ-044,Ridge,PM,2026-07-03,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+field.csv:940,WO-01876,EQ-061,Vale,PM,2026-07-30,2026-08-05,5,Review,Coordinator,Late,Review delayed handoff at shift change
+field.csv:941,WO-01878,EQ-038,Ridge,CM,2026-11-12,2026-11-12,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:943,WO-01882,EQ-015,Pine,CM,2026-09-03,2026-09-05,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:945,WO-01886,EQ-083,Ridge,XX,2026-10-14,2026-10-15,6,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:946,WO-01888,EQ-005,Ridge,,2026-08-26,2026-08-28,4,Hold,Planner,Category,Map to an approved maintenance category
+field.csv:948,WO-01892,EQ-004,Vale,PM,2026-09-13,2026-09-14,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:949,WO-01894,EQ-067,Vale,CM,2026-07-19,2026-07-21,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:95,WO-00186,EQ-068,Ridge,PM,2026-07-24,2026-07-24,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:960,WO-01916,EQ-065,Ridge,PM,2026-08-11,2026-08-13,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+field.csv:963,WO-01922,EQ-015,Vale,CM,2026-08-09,2026-08-09,9,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:964,WO-01924,EQ-042,Pine,PM,2026-11-22,2026-11-23,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:970,WO-01936,EQ-011,Ridge,CM,2026-10-30,2026-10-31,0,Hold,Field lead,Positive,Verify hours exceed zero
+field.csv:973,WO-01942,EQ-032,Vale,PM,2026-11-09,2026-11-11,6,Hold,Asset steward,Location,Confirm site against equipment register
+field.csv:977,WO-01950,EQ-007,Vale,CM,2026-11-10,2026-11-11,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:989,WO-01974,EQ-038,Ridge,CM,2026-09-25,2026-09-25,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+field.csv:991,WO-01978,EQ-042,Pine,PM,2026-09-20,2026-09-21,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+field.csv:997,WO-01990,EQ-075,Pine,CM,2026-09-23,2026-09-23,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1002,WO-02001,EQ-021,Vale,CM,2026-10-22,2026-05-01,5,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1005,WO-02007,EQ-036,Pine,PM,2026-11-14,2026-11-20,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1009,WO-02015,EQ-999,Vale,CM,2026-11-04,2026-11-06,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1019,WO-02035,EQ-006,Vale,CM,2026-08-20,2026-08-21,4,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:102,WO-00201,EQ-061,Vale,CM,2026-08-11,2026-08-17,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1020,WO-02037,EQ-001,Vale,PM,2026-07-11,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1023,WO-02043,EQ-035,Ridge,PM,2026-07-02,2026-07-02,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1024,WO-02045,EQ-012,Pine,PM,2026-07-31,2026-08-06,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1025,WO-02047,EQ-002,Ridge,PM,2026-07-04,2026-07-05,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1029,WO-02055,EQ-064,Vale,CM,2026-10-17,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1038,WO-02073,EQ-066,Pine,,2026-07-07,2026-07-07,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1039,WO-02075,EQ-024,Vale,CM,2026-02-30,2026-08-29,8,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1042,WO-02081,EQ-030,Pine,PM,2026-09-19,2026-09-20,5,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1043,WO-02083,EQ-018,Pine,CM,2026-11-03,2026-11-03,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1044,WO-02085,EQ-088,Vale,,2026-07-27,2026-08-02,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1045,WO-02087,EQ-088,Pine,CM,2026-09-26,2026-09-28,3,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1047,WO-02091,EQ-027,Pine,PM,2026-07-27,2026-08-02,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1051,WO-02099,EQ-999,Vale,CM,2026-02-30,2026-07-30,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1060,WO-02117,EQ-003,Pine,,2026-08-30,2026-08-30,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1065,WO-02127,EQ-071,Ridge,CM,2026-10-24,2026-10-30,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1068,WO-02133,EQ-056,Ridge,PM,2026-09-08,2026-09-14,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1073,WO-02143,EQ-999,Pine,PM,2026-10-23,2026-10-24,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1077,WO-02151,EQ-013,Vale,CM,2026-11-17,2026-11-23,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1078,WO-02153,EQ-077,Ridge,PM,2026-09-06,2026-09-12,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:108,WO-00213,EQ-071,Ridge,CM,2026-07-31,2026-08-06,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1085,WO-02167,EQ-005,Ridge,PM,2026-07-22,2026-07-28,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1086,WO-02169,EQ-036,Vale,PM,2026-11-10,2026-11-10,3,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1087,WO-02171,EQ-018,Pine,PM,2026-07-01,2026-07-07,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1092,WO-02181,EQ-999,Vale,PM,2026-11-22,2026-11-24,36,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1097,WO-02191,EQ-044,Ridge,PM,2026-08-30,2026-09-05,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1102,WO-02201,EQ-027,Pine,PM,2026-02-30,2026-08-09,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1106,WO-02209,EQ-072,Pine,CM,2026-07-05,2026-07-06,n/a,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1110,WO-02217,EQ-034,Vale,CM,2026-10-17,2026-10-19,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:1115,WO-02227,EQ-068,Ridge,PM,2026-11-01,2026-11-02,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1122,WO-02241,EQ-019,Vale,CM,2026-09-10,2026-09-16,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1128,WO-02253,EQ-024,Pine,,2026-08-26,2026-09-01,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1129,WO-02255,EQ-010,Vale,CM,2026-08-08,2026-08-14,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:113,WO-00223,EQ-049,Vale,PM,2026-09-07,2026-09-13,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1132,WO-02261,EQ-029,Vale,CM,2026-09-03,2026-09-05,8,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1133,WO-02263,EQ-003,Pine,CM,2026-11-15,2026-11-16,3,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1134,WO-02265,EQ-002,Ridge,,2026-07-21,2026-07-22,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1138,WO-02273,EQ-029,Vale,PM,2026-11-09,2026-11-10,36,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1139,WO-02275,EQ-031,Vale,PM,2026-09-15,2026-09-21,36,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1144,WO-02285,EQ-013,Vale,CM,2026-09-02,2026-09-02,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:1147,X2291,EQ-071,Ridge,PM,2026-07-14,2026-07-14,6,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:1149,WO-02295,EQ-037,Vale,CM,2026-11-11,2026-11-13,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:115,WO-00227,EQ-086,Ridge,PM,2026-09-01,2026-09-07,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1150,WO-02297,EQ-027,Pine,CM,2026-02-30,2026-09-23,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1153,WO-02303,EQ-040,Vale,,2026-11-13,2026-11-14,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1154,WO-02305,EQ-052,Vale,XX,2026-09-01,2026-09-01,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1155,WO-02307,EQ-029,Ridge,CM,2026-02-30,2026-10-09,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1156,WO-02309,EQ-068,Ridge,PM,2026-08-14,2026-08-14,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1157,WO-02311,EQ-044,Ridge,,2026-09-19,2026-09-21,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1158,X2313,EQ-053,Ridge,CM,2026-02-30,2026-09-04,3,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:116,WO-00229,EQ-031,Vale,CM,2026-09-24,2026-09-25,n/a,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1160,WO-02317,EQ-033,Pine,PM,2026-02-30,2026-11-19,8,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1162,WO-02321,EQ-084,Pine,CM,2026-09-06,2026-09-06,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1170,WO-02337,EQ-025,Vale,PM,2026-10-26,2026-10-26,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:1177,WO-02351,EQ-083,Ridge,PM,2026-11-07,2026-11-08,0,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1179,WO-02355,EQ-082,Vale,PM,2026-10-15,2026-10-16,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1182,WO-02361,EQ-056,Ridge,,2026-07-01,2026-07-02,0,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1186,WO-02369,EQ-072,Pine,PM,2026-09-22,2026-09-28,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1192,WO-02381,EQ-053,Ridge,PM,2026-09-05,2026-09-11,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1197,WO-02391,EQ-031,Vale,CM,2026-11-02,2026-11-08,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1198,WO-02393,EQ-999,Vale,PM,2026-07-01,2026-07-02,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:12,WO-00021,EQ-051,Pine,,2026-11-10,2026-11-12,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:120,WO-00237,EQ-067,Vale,,2026-07-01,2026-07-07,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1202,WO-02401,EQ-030,Pine,PM,2026-07-24,2026-07-25,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1204,WO-02405,EQ-069,Pine,PM,2026-10-16,2026-10-22,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1207,WO-02411,EQ-036,Vale,PM,2026-09-03,2026-09-09,9,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1208,WO-02413,EQ-079,Vale,PM,2026-07-22,2026-07-22,36,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1219,WO-02435,EQ-015,Pine,PM,2026-02-30,2026-08-27,6,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:122,WO-00241,EQ-063,Pine,CM,2026-10-15,2026-10-21,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1220,WO-02437,EQ-064,Vale,CM,2026-10-08,2026-10-09,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1221,WO-02439,EQ-065,Vale,PM,2026-11-22,2026-11-28,9,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1222,WO-02441,EQ-036,Pine,XX,2026-09-12,2026-09-13,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1223,WO-02443,EQ-059,Ridge,,2026-10-24,2026-10-25,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1224,WO-02445,EQ-059,Ridge,PM,2026-10-16,2026-10-17,7,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1225,WO-02447,EQ-087,Pine,CM,2026-08-20,2026-08-20,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1229,WO-02455,EQ-999,Pine,PM,2026-10-23,2026-10-23,0,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:123,WO-00243,EQ-056,Ridge,CM,2026-10-14,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1234,WO-02465,EQ-020,Ridge,PM,2026-09-08,2026-09-14,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1237,WO-02471,EQ-001,Vale,,2026-08-30,2026-09-01,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1239,WO-02475,EQ-036,Pine,,2026-10-11,2026-10-13,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1245,WO-02487,EQ-072,Pine,CM,2026-10-28,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:125,WO-00247,EQ-071,Ridge,PM,2026-10-14,2026-10-20,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1254,WO-02505,EQ-074,Ridge,PM,2026-10-09,2026-10-15,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1256,WO-02509,EQ-063,Pine,CM,2026-07-24,2026-07-25,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:1258,WO-02513,EQ-061,Vale,CM,2026-02-30,2026-09-02,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1259,WO-02515,EQ-071,Ridge,PM,2026-10-24,2026-10-30,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1260,WO-02517,EQ-036,Pine,CM,2026-07-13,2026-07-13,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1266,WO-02529,EQ-064,Vale,,2026-11-07,2026-11-08,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1268,WO-02533,EQ-005,Ridge,CM,2026-09-28,2026-10-04,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1275,WO-02547,EQ-000,Pine,CM,2026-07-12,2026-07-18,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1278,WO-02553,EQ-050,Ridge,PM,2026-07-19,2026-07-25,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1280,WO-02557,EQ-080,Ridge,,2026-10-04,2026-10-05,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1281,WO-02559,EQ-021,Pine,,2026-11-17,2026-11-19,9,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1283,WO-02563,EQ-032,Ridge,CM,2026-08-14,2026-08-20,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1284,WO-02565,EQ-003,Pine,XX,2026-07-12,2026-07-18,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1285,WO-02567,EQ-028,Vale,PM,2026-11-05,2026-11-07,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1286,WO-02569,EQ-013,Vale,CM,2026-08-23,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1288,WO-02573,EQ-088,Vale,PM,2026-10-26,2026-11-01,2,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:129,WO-00255,EQ-083,Vale,PM,2026-07-02,2026-07-04,3,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1290,WO-02577,EQ-999,Ridge,CM,2026-07-18,2026-07-20,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1295,WO-02587,EQ-010,Pine,PM,2026-09-12,2026-09-14,5,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1299,WO-02595,EQ-035,Ridge,PM,2026-10-17,2026-10-23,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1304,WO-02605,EQ-066,Pine,PM,2026-10-29,2026-11-04,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:131,WO-00259,EQ-043,Vale,CM,2026-09-18,2026-09-24,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1313,WO-02623,EQ-001,Vale,CM,2026-10-24,2026-10-30,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1314,WO-02625,EQ-048,Pine,CM,2026-07-03,2026-07-05,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1315,WO-02627,EQ-051,Pine,CM,2026-02-30,2026-10-11,6,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1319,WO-02635,EQ-071,Ridge,,2026-09-13,2026-09-13,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1321,WO-02639,EQ-089,Ridge,CM,2026-07-17,2026-07-23,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1322,WO-02641,EQ-089,Ridge,PM,2026-11-10,2026-11-16,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1323,WO-02643,EQ-084,Pine,CM,2026-10-22,2026-10-23,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1326,WO-02649,EQ-082,Vale,CM,2026-02-30,2026-08-23,8,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1333,WO-02663,EQ-008,Ridge,XX,2026-11-21,2026-11-22,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1336,WO-02669,EQ-011,Ridge,XX,2026-10-28,2026-11-03,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1337,WO-02671,EQ-061,Vale,CM,2026-08-11,2026-08-17,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:134,WO-00265,EQ-068,Ridge,PM,2026-10-01,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1344,WO-02685,EQ-029,Ridge,CM,2026-09-05,2026-05-01,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1350,WO-02697,EQ-058,Vale,PM,2026-08-24,2026-08-26,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1351,WO-02699,EQ-999,Pine,XX,2026-07-27,2026-07-28,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1352,WO-02701,EQ-040,Vale,PM,2026-07-28,2026-08-03,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1355,WO-02707,EQ-023,Ridge,PM,2026-07-05,2026-07-11,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1356,WO-02709,EQ-078,Pine,CM,2026-07-12,2026-07-18,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1357,WO-02711,EQ-014,Ridge,CM,2026-07-29,2026-08-04,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1361,WO-02719,EQ-010,Vale,CM,2026-07-09,2026-07-15,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1368,WO-02733,EQ-059,Ridge,CM,2026-07-26,2026-08-01,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1372,WO-02741,EQ-081,Pine,PM,2026-07-09,2026-07-15,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1383,WO-02763,EQ-018,Pine,PM,2026-10-29,2026-10-29,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1385,WO-02767,EQ-061,Vale,CM,2026-07-25,2026-07-31,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1389,WO-02775,EQ-057,Pine,XX,2026-08-27,2026-08-29,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1390,WO-02777,EQ-066,Pine,CM,2026-10-27,2026-11-02,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1397,WO-02791,EQ-066,Pine,CM,2026-09-01,2026-09-07,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1399,WO-02795,EQ-088,Vale,PM,2026-07-16,2026-07-17,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:14,WO-00025,EQ-035,Ridge,PM,2026-08-07,2026-08-07,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:140,X277,EQ-013,Vale,PM,2026-11-05,2026-11-05,3,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:1401,WO-02799,EQ-042,Pine,XX,2026-11-10,2026-11-11,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1402,WO-02801,EQ-080,Ridge,PM,2026-07-23,2026-07-29,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1403,WO-02803,EQ-019,Vale,CM,2026-02-30,2026-07-31,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1407,WO-02811,EQ-065,Ridge,CM,2026-07-14,2026-07-20,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:1414,WO-02825,EQ-999,Pine,PM,2026-08-12,2026-08-12,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1415,WO-02827,EQ-030,Pine,PM,2026-08-10,2026-08-16,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1416,WO-02829,EQ-061,Vale,CM,2026-09-10,2026-09-16,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1418,WO-02833,EQ-070,Vale,PM,2026-08-02,2026-08-02,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1420,WO-02837,EQ-022,Vale,PM,2026-11-16,2026-11-16,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1421,WO-02839,EQ-999,Ridge,PM,2026-07-16,2026-07-22,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1427,WO-02851,EQ-056,Ridge,PM,2026-07-31,2026-08-06,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1429,WO-02855,EQ-020,Ridge,PM,2026-11-21,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1433,WO-02863,EQ-026,Vale,PM,2026-10-09,2026-10-15,6,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1436,WO-02869,EQ-079,Pine,CM,2026-07-28,2026-07-29,8,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1437,WO-02871,EQ-080,Ridge,PM,2026-09-29,2026-09-30,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1439,WO-02875,EQ-044,Vale,XX,2026-08-15,2026-08-21,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1440,WO-02877,EQ-004,Vale,PM,2026-10-27,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1442,WO-02881,EQ-074,Ridge,,2026-07-04,2026-07-05,9,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1443,WO-02883,EQ-084,Pine,CM,2026-07-06,2026-07-12,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1444,WO-02885,EQ-017,Ridge,PM,2026-07-08,2026-07-14,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1446,WO-02889,EQ-019,Vale,CM,2026-11-18,2026-11-20,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1448,WO-02893,EQ-009,Pine,CM,2026-07-27,2026-07-27,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1449,WO-02895,EQ-999,Vale,CM,2026-10-11,2026-10-12,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:145,WO-00287,EQ-037,Vale,CM,2026-11-11,2026-11-17,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1454,WO-02905,EQ-011,Ridge,XX,2026-11-15,2026-11-16,9,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1459,WO-02915,EQ-082,Vale,XX,2026-07-13,2026-07-15,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:146,WO-00289,EQ-024,Pine,CM,2026-07-19,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:1460,WO-02917,EQ-035,Ridge,PM,2026-08-11,2026-08-17,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1461,WO-02919,EQ-048,Pine,CM,2026-10-17,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:147,WO-00291,EQ-013,Pine,CM,2026-08-02,2026-08-03,6,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:1471,WO-02939,EQ-010,Vale,CM,2026-09-30,2026-10-01,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:1472,WO-02941,EQ-064,Vale,PM,2026-10-06,2026-10-12,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:1474,WO-02945,EQ-053,Ridge,CM,2026-10-27,2026-10-29,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:1475,WO-02947,EQ-079,Vale,,2026-10-19,2026-10-19,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1489,WO-02975,EQ-043,Vale,PM,2026-08-15,2026-08-17,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:149,WO-00295,EQ-003,Pine,CM,2026-09-05,2026-09-05,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1491,WO-02979,EQ-030,Pine,,2026-11-02,2026-11-03,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1496,X2989,EQ-015,Pine,CM,2026-07-31,2026-07-31,8,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:1500,WO-02997,EQ-007,Vale,,2026-09-29,2026-10-01,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1501,WO-02999,EQ-045,Pine,CM,2026-08-16,2026-08-18,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:1502,WO-01250,EQ-059,Ridge,PM,2026-02-30,2026-10-08,12,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1503,WO-00796,EQ-007,Vale,PM,2026-09-15,2026-09-16,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1504,WO-02443,EQ-059,Ridge,,2026-10-24,2026-10-25,12,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1505,WO-00762,EQ-045,Pine,CM,2026-09-05,2026-09-06,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1506,WO-00439,EQ-006,Pine,PM,2026-09-09,2026-09-09,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1507,WO-02091,EQ-027,Pine,PM,2026-07-27,2026-08-02,12,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1508,WO-00350,EQ-085,Vale,CM,2026-09-27,2026-09-27,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1509,WO-02722,EQ-077,Ridge,CM,2026-08-31,2026-09-02,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:151,WO-00299,EQ-023,Ridge,,2026-09-20,2026-09-26,9,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1510,WO-01447,EQ-045,Pine,CM,2026-02-30,2026-09-06,12,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:1511,WO-01326,EQ-014,Ridge,CM,2026-10-16,2026-10-18,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1512,WO-01016,EQ-063,Pine,PM,2026-08-23,2026-08-24,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1513,WO-00795,EQ-043,Vale,CM,2026-07-11,2026-07-11,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1514,WO-00433,EQ-082,Vale,CM,2026-07-30,2026-07-30,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1515,WO-02081,EQ-030,Pine,PM,2026-09-19,2026-09-20,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1516,WO-01099,EQ-052,Vale,XX,2026-09-22,2026-09-28,12,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1517,WO-00883,EQ-018,Pine,PM,2026-09-06,2026-09-06,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1518,WO-02445,EQ-059,Ridge,PM,2026-10-16,2026-10-17,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1519,WO-01961,EQ-046,Vale,CM,2026-09-07,2026-09-09,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:152,WO-00301,EQ-999,Pine,PM,2026-10-03,2026-10-04,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1520,WO-02002,EQ-030,Pine,PM,2026-10-29,2026-10-29,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1521,WO-02573,EQ-088,Vale,PM,2026-10-26,2026-11-01,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1522,WO-02413,EQ-079,Vale,PM,2026-07-22,2026-07-22,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1523,WO-01800,EQ-061,Vale,CM,2026-11-22,2026-11-23,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1524,WO-00374,EQ-022,Vale,CM,2026-08-23,2026-08-23,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1525,WO-00304,EQ-068,Ridge,CM,2026-09-28,2026-09-30,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1526,WO-00898,EQ-999,Ridge,PM,2026-07-22,2026-07-22,12,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1527,WO-02508,EQ-022,Vale,PM,2026-07-26,2026-07-26,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1528,WO-02578,EQ-050,Ridge,,2026-09-30,2026-10-01,12,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1529,WO-02263,EQ-003,Pine,CM,2026-11-15,2026-11-16,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1530,WO-00048,EQ-082,Vale,PM,2026-07-21,2026-07-21,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1531,WO-02688,EQ-044,Ridge,CM,2026-08-31,2026-09-01,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1532,X552,EQ-061,Vale,PM,2026-10-09,2026-10-11,12,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:1533,WO-00143,EQ-021,Pine,PM,2026-11-12,2026-11-14,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1534,WO-00908,EQ-083,Ridge,,2026-10-28,2026-10-28,12,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1535,WO-01974,EQ-038,Ridge,CM,2026-09-25,2026-09-25,12,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:1536,WO-02628,EQ-075,Pine,PM,2026-07-09,2026-07-11,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1537,WO-00939,EQ-042,Vale,PM,2026-07-05,2026-07-07,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1538,WO-00947,EQ-012,Pine,PM,2026-07-29,2026-07-31,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1539,WO-02808,EQ-055,Vale,CM,2026-11-07,2026-11-08,12,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:1540,WO-01347,EQ-018,Pine,XX,2026-10-28,2026-11-03,12,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:1541,WO-00484,EQ-008,Ridge,PM,2026-02-30,2026-08-18,12,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:157,WO-00311,EQ-067,Vale,,2026-09-27,2026-09-27,7,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:158,WO-00313,EQ-075,Pine,CM,2026-09-09,2026-09-10,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:159,WO-00315,EQ-016,Vale,PM,2026-02-30,2026-11-28,36,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:160,WO-00317,EQ-014,Ridge,CM,2026-08-07,2026-08-13,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:162,WO-00321,EQ-999,Vale,PM,2026-11-11,2026-11-12,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:164,WO-00325,EQ-039,Pine,PM,2026-02-30,2026-10-12,6,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:167,WO-00331,EQ-058,Vale,PM,2026-11-08,2026-11-08,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:17,WO-00031,EQ-081,Pine,PM,2026-10-29,2026-11-04,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:173,WO-00343,EQ-046,Vale,CM,2026-10-03,2026-10-04,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:174,WO-00345,EQ-081,Vale,PM,2026-08-29,2026-08-30,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:175,WO-00347,EQ-037,Vale,CM,2026-08-04,2026-08-04,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:176,WO-00349,EQ-080,Ridge,CM,2026-07-13,2026-07-13,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:177,WO-00351,EQ-007,Vale,CM,2026-11-10,2026-11-16,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:179,WO-00355,EQ-065,Ridge,,2026-09-22,2026-09-23,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:180,WO-00357,EQ-087,Pine,CM,2026-09-13,2026-09-19,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:183,WO-00363,EQ-058,Vale,,2026-08-05,2026-08-05,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:185,WO-00367,EQ-081,Pine,CM,2026-10-28,2026-11-03,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:186,WO-00369,EQ-048,Pine,PM,2026-10-06,2026-10-06,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:188,WO-00373,EQ-007,Pine,CM,2026-09-20,2026-09-21,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:189,WO-00375,EQ-999,Vale,PM,2026-08-07,2026-08-13,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:192,WO-00381,EQ-078,Pine,,2026-08-21,2026-08-27,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:197,X391,EQ-082,Vale,PM,2026-10-10,2026-10-11,2,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:198,WO-00393,EQ-031,Vale,PM,2026-11-18,2026-11-24,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:200,WO-00397,EQ-999,Ridge,CM,2026-08-28,2026-08-28,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:201,WO-00399,EQ-042,Pine,CM,2026-09-09,2026-09-09,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:202,WO-00401,EQ-071,Ridge,PM,2026-09-27,2026-10-03,36,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:204,WO-00405,EQ-999,Pine,PM,2026-09-24,2026-09-25,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:205,WO-00407,EQ-022,Vale,CM,2026-11-17,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:206,WO-00409,EQ-999,Ridge,PM,2026-10-06,2026-10-08,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:207,WO-00411,EQ-081,Vale,CM,2026-10-22,2026-10-23,4,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:214,WO-00425,EQ-062,Vale,PM,2026-08-14,2026-08-15,4,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:216,X429,EQ-004,Vale,PM,2026-08-11,2026-08-12,8,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:217,WO-00431,EQ-062,Ridge,XX,2026-07-09,2026-07-10,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:218,WO-00433,EQ-082,Vale,CM,2026-07-30,2026-07-30,9,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:221,WO-00439,EQ-006,Pine,PM,2026-09-09,2026-09-09,36,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:223,WO-00443,EQ-014,Ridge,CM,2026-11-09,2026-11-15,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:225,WO-00447,EQ-999,Pine,CM,2026-07-28,2026-07-30,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:227,WO-00451,EQ-027,Pine,CM,2026-10-30,2026-10-31,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:23,WO-00043,EQ-055,Vale,PM,2026-07-17,2026-07-23,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:230,WO-00457,EQ-005,Ridge,CM,2026-11-09,2026-11-09,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:236,WO-00469,EQ-008,Ridge,PM,2026-09-09,2026-05-01,9,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:238,WO-00473,EQ-036,Vale,PM,2026-11-21,2026-11-21,2,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:245,WO-00487,EQ-080,Ridge,PM,2026-09-14,2026-09-20,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:246,WO-00489,EQ-086,Ridge,PM,2026-10-22,2026-10-28,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:248,WO-00493,EQ-000,Pine,PM,2026-09-02,2026-09-08,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:250,WO-00497,EQ-006,Pine,CM,2026-09-04,2026-09-10,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:256,WO-00509,EQ-048,Pine,PM,2026-08-17,2026-05-01,3,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:257,WO-00511,EQ-008,Ridge,CM,2026-10-02,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:259,WO-00515,EQ-056,Ridge,PM,2026-09-28,2026-09-30,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:26,WO-00049,EQ-047,Ridge,XX,2026-10-12,2026-10-14,7,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:261,WO-00519,EQ-089,Ridge,XX,2026-10-15,2026-10-17,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:264,WO-00525,EQ-087,Pine,CM,2026-07-28,2026-08-03,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:265,WO-00527,EQ-037,Vale,PM,2026-08-17,2026-08-17,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:268,WO-00533,EQ-999,Vale,PM,2026-08-26,2026-08-27,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:275,WO-00547,EQ-077,Ridge,PM,2026-10-09,2026-10-15,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:276,WO-00549,EQ-071,Ridge,PM,2026-07-29,2026-07-30,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:279,WO-00555,EQ-999,Vale,CM,2026-07-21,2026-07-21,n/a,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:28,WO-00053,EQ-086,Ridge,PM,2026-02-30,2026-09-15,36,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:284,WO-00565,EQ-082,Vale,PM,2026-10-16,2026-10-22,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:285,WO-00567,EQ-013,Vale,PM,2026-09-15,2026-09-17,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:286,WO-00569,EQ-039,Pine,CM,2026-10-31,2026-11-06,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:289,WO-00575,EQ-045,Pine,CM,2026-07-25,2026-07-25,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:293,WO-00583,EQ-016,Vale,PM,2026-02-30,2026-10-24,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:296,WO-00589,EQ-071,Ridge,CM,2026-09-07,2026-09-13,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:3,WO-00003,EQ-017,Vale,PM,2026-08-12,2026-08-14,2,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:302,WO-00601,EQ-061,Vale,CM,2026-08-28,2026-08-30,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:305,WO-00607,EQ-070,Vale,PM,2026-08-30,2026-09-05,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:310,WO-00617,EQ-019,Vale,PM,2026-11-01,2026-11-07,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:312,WO-00621,EQ-019,Vale,CM,2026-09-18,2026-09-24,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:316,WO-00629,EQ-078,Pine,CM,2026-10-09,2026-10-15,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:318,WO-00633,EQ-088,Vale,PM,2026-10-26,2026-11-01,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:320,WO-00637,EQ-068,Ridge,PM,2026-10-04,2026-10-05,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:321,WO-00639,EQ-033,Pine,,2026-07-20,2026-07-20,7,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:322,WO-00641,EQ-019,Vale,,2026-10-07,2026-10-07,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:323,WO-00643,EQ-075,Pine,CM,2026-09-19,2026-09-19,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:331,WO-00659,EQ-071,Ridge,CM,2026-11-20,2026-11-22,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:334,WO-00665,EQ-032,Vale,PM,2026-11-07,2026-05-01,5,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:339,WO-00675,EQ-052,Vale,,2026-09-16,2026-09-16,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:34,WO-00065,EQ-085,Vale,PM,2026-08-11,2026-05-01,2,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:341,WO-00679,EQ-018,Pine,,2026-07-21,2026-07-23,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:344,WO-00685,EQ-079,Pine,PM,2026-08-31,2026-09-01,9,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:348,WO-00693,EQ-059,Vale,PM,2026-08-18,2026-08-20,5,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:35,WO-00067,EQ-014,Vale,,2026-11-19,2026-11-20,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:352,WO-00701,EQ-072,Pine,CM,2026-07-13,2026-07-19,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:353,WO-00703,EQ-074,Ridge,PM,2026-09-06,2026-05-01,6,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:354,WO-00705,EQ-006,Pine,XX,2026-09-09,2026-09-10,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:356,WO-00709,EQ-081,Pine,PM,2026-11-01,2026-11-02,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:359,WO-00715,EQ-081,Pine,XX,2026-07-19,2026-07-25,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:363,WO-00723,EQ-066,Pine,PM,2026-02-30,2026-08-15,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:369,WO-00735,EQ-041,Ridge,PM,2026-09-25,2026-10-01,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:370,WO-00737,EQ-039,Pine,PM,2026-07-23,2026-07-29,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:371,WO-00739,EQ-023,Ridge,PM,2026-09-14,2026-09-20,36,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:373,X743,EQ-079,Vale,PM,2026-09-20,2026-09-21,4,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:374,WO-00745,EQ-052,Vale,,2026-07-27,2026-07-28,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:377,WO-00751,EQ-022,Vale,PM,2026-07-26,2026-08-01,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:378,X753,EQ-081,Pine,CM,2026-09-21,2026-09-27,8,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:379,WO-00755,EQ-034,Pine,CM,2026-10-15,2026-10-17,3,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:382,WO-00761,EQ-014,Ridge,PM,2026-11-16,2026-11-22,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:383,WO-00763,EQ-043,Vale,PM,2026-09-07,2026-09-13,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:384,WO-00765,EQ-060,Vale,CM,2026-02-30,2026-10-12,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:391,WO-00779,EQ-075,Pine,PM,2026-09-15,2026-09-16,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:392,WO-00781,EQ-085,Vale,,2026-08-04,2026-08-05,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:393,WO-00783,EQ-028,Vale,CM,2026-10-28,2026-10-30,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:399,WO-00795,EQ-043,Vale,CM,2026-07-11,2026-07-11,3,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:4,WO-00005,EQ-043,Vale,PM,2026-07-12,2026-07-14,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:411,WO-00819,EQ-017,Ridge,PM,2026-09-10,2026-09-16,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:415,WO-00827,EQ-021,Pine,PM,2026-08-22,2026-08-28,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:422,WO-00841,EQ-074,Ridge,CM,2026-07-03,2026-07-03,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:423,WO-00843,EQ-058,Vale,CM,2026-10-17,2026-10-23,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:426,WO-00849,EQ-031,Vale,PM,2026-11-09,2026-11-10,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:43,WO-00083,EQ-049,Vale,CM,2026-09-06,2026-09-12,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:430,WO-00857,EQ-059,Vale,PM,2026-11-04,2026-11-05,2,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:433,WO-00863,EQ-086,Ridge,PM,2026-08-12,2026-08-14,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:436,WO-00869,EQ-057,Pine,,2026-08-25,2026-08-26,7,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:443,WO-00883,EQ-018,Pine,PM,2026-09-06,2026-09-06,5,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:445,WO-00887,EQ-075,Pine,CM,2026-10-11,2026-10-13,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:448,WO-00893,EQ-045,Pine,PM,2026-08-17,2026-08-23,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:45,WO-00087,EQ-008,Ridge,PM,2026-09-17,2026-05-01,36,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:450,WO-00897,EQ-089,Ridge,XX,2026-08-18,2026-08-24,9,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:453,WO-00903,EQ-023,Vale,PM,2026-02-30,2026-10-04,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:455,WO-00907,EQ-048,Vale,PM,2026-08-16,2026-08-17,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:457,WO-00911,EQ-025,Vale,XX,2026-10-27,2026-10-29,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:46,WO-00089,EQ-043,Vale,PM,2026-09-22,2026-09-28,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:462,WO-00921,EQ-015,Pine,PM,2026-10-28,2026-11-03,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:465,WO-00927,EQ-048,Pine,CM,2026-07-17,2026-07-23,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:467,WO-00931,EQ-044,Vale,PM,2026-02-30,2026-07-06,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:468,WO-00933,EQ-023,Ridge,PM,2026-10-12,2026-05-01,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:470,WO-00937,EQ-020,Ridge,XX,2026-10-25,2026-10-31,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:471,WO-00939,EQ-042,Vale,PM,2026-07-05,2026-07-07,2,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:473,WO-00943,EQ-017,Ridge,CM,2026-09-21,2026-09-23,2,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:475,WO-00947,EQ-012,Pine,PM,2026-07-29,2026-07-31,5,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:478,WO-00953,EQ-079,Vale,PM,2026-11-03,2026-11-09,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:481,WO-00959,EQ-999,Ridge,CM,2026-08-02,2026-08-03,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:483,WO-00963,EQ-016,Vale,CM,2026-09-22,2026-09-28,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:486,WO-00969,EQ-026,Ridge,CM,2026-09-15,2026-09-21,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:499,WO-00995,EQ-062,Ridge,PM,2026-08-23,2026-08-23,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:50,WO-00097,EQ-017,Ridge,PM,2026-08-05,2026-08-11,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:504,WO-01005,EQ-050,Ridge,PM,2026-08-30,2026-09-05,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:508,WO-01013,EQ-074,Ridge,,2026-09-01,2026-09-07,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:511,WO-01019,EQ-018,Pine,,2026-10-24,2026-10-24,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:514,WO-01025,EQ-036,Pine,PM,2026-07-14,2026-07-20,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:515,WO-01027,EQ-052,Vale,PM,2026-10-19,2026-10-21,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:518,WO-01033,EQ-999,Vale,CM,2026-07-05,2026-07-11,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:52,WO-00101,EQ-000,Pine,XX,2026-10-09,2026-10-11,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:523,WO-01043,EQ-034,Vale,CM,2026-08-21,2026-08-27,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:525,WO-01047,EQ-081,Vale,CM,2026-10-06,2026-10-07,8,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:526,WO-01049,EQ-021,Pine,CM,2026-07-05,2026-07-11,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:527,WO-01051,EQ-051,Pine,PM,2026-10-12,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:528,X1053,EQ-005,Ridge,PM,2026-07-04,2026-07-06,9,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:533,X1063,EQ-067,Vale,PM,2026-10-08,2026-10-08,5,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:535,WO-01067,EQ-014,Ridge,,2026-07-07,2026-07-07,7,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:537,WO-01071,EQ-080,Vale,PM,2026-11-13,2026-11-15,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:542,WO-01081,EQ-079,Vale,CM,2026-08-04,2026-05-01,8,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:544,WO-01085,EQ-008,Ridge,PM,2026-08-19,2026-08-25,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:547,WO-01091,EQ-070,Vale,PM,2026-07-21,2026-07-27,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:55,WO-00107,EQ-999,Ridge,PM,2026-09-04,2026-09-05,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:551,WO-01099,EQ-052,Vale,XX,2026-09-22,2026-09-28,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:555,WO-01107,EQ-006,Pine,PM,2026-10-19,2026-10-25,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:557,WO-01111,EQ-024,Pine,CM,2026-08-07,2026-08-13,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:560,X1117,EQ-999,Pine,CM,2026-08-03,2026-08-04,3,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:561,WO-01119,EQ-083,Ridge,PM,2026-08-01,2026-08-07,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:566,WO-01129,EQ-010,Vale,PM,2026-07-18,2026-07-19,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:567,WO-01131,EQ-067,Vale,CM,2026-07-22,2026-07-28,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:568,WO-01133,EQ-016,Vale,PM,2026-11-15,2026-11-15,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:569,X1135,EQ-038,Ridge,PM,2026-10-16,2026-10-16,5,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:573,WO-01143,EQ-051,Pine,,2026-10-11,2026-10-12,n/a,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:578,WO-01153,EQ-013,Vale,CM,2026-02-30,2026-08-08,3,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:58,WO-00113,EQ-015,Pine,CM,2026-08-08,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:583,WO-01163,EQ-008,Ridge,CM,2026-08-09,2026-08-11,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:584,WO-01165,EQ-084,Pine,CM,2026-10-28,2026-11-03,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:589,WO-01175,EQ-065,Ridge,CM,2026-10-27,2026-10-28,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:591,WO-01179,EQ-021,Pine,PM,2026-10-25,2026-10-31,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:592,WO-01181,EQ-011,Ridge,PM,2026-02-30,2026-08-04,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:595,WO-01187,EQ-078,Pine,CM,2026-08-28,2026-09-03,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:598,X1193,EQ-006,Pine,CM,2026-10-02,2026-10-04,8,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:600,WO-01197,EQ-014,Ridge,CM,2026-07-13,2026-07-19,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:602,WO-01201,EQ-039,Vale,PM,2026-09-19,2026-09-21,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:605,WO-01207,EQ-017,Ridge,CM,2026-09-06,2026-09-12,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:610,WO-01217,EQ-021,Pine,PM,2026-11-15,2026-11-15,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:618,WO-01233,EQ-072,Pine,PM,2026-11-14,2026-05-01,7,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:633,WO-01263,EQ-082,Vale,CM,2026-09-02,2026-09-08,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:636,WO-01269,EQ-014,Ridge,CM,2026-10-27,2026-11-02,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:638,WO-01273,EQ-039,Pine,,2026-11-01,2026-11-03,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:644,WO-01285,EQ-065,Ridge,CM,2026-07-21,2026-07-22,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:646,WO-01289,EQ-029,Ridge,PM,2026-07-15,2026-07-21,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:648,X1293,EQ-069,Pine,PM,2026-10-12,2026-10-14,9,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:655,WO-01307,EQ-065,Ridge,CM,2026-08-30,2026-09-05,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:663,WO-01323,EQ-016,Pine,PM,2026-08-04,2026-08-04,4,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:666,WO-01329,EQ-015,Pine,XX,2026-10-08,2026-10-14,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:670,WO-01337,EQ-058,Vale,PM,2026-09-23,2026-09-23,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:671,WO-01339,EQ-081,Pine,CM,2026-02-30,2026-08-29,3,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:675,WO-01347,EQ-018,Pine,XX,2026-10-28,2026-11-03,7,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:679,WO-01355,EQ-045,Pine,PM,2026-10-12,2026-10-14,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:68,WO-00133,EQ-999,Vale,PM,2026-11-21,2026-11-22,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:681,WO-01359,EQ-066,Pine,CM,2026-11-17,2026-11-23,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:687,WO-01371,EQ-029,Ridge,PM,2026-07-02,2026-07-04,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:69,WO-00135,EQ-060,Vale,CM,2026-08-25,2026-08-31,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:691,WO-01379,EQ-047,Ridge,PM,2026-10-03,2026-10-09,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:693,WO-01383,EQ-046,Vale,CM,2026-11-22,2026-11-28,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:696,WO-01389,EQ-040,Vale,,2026-09-01,2026-09-03,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:7,WO-00011,EQ-089,Ridge,,2026-08-24,2026-08-25,4,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:704,WO-01405,EQ-028,Vale,CM,2026-08-31,2026-09-06,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:705,WO-01407,EQ-039,Pine,PM,2026-10-31,2026-11-06,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:706,WO-01409,EQ-045,Pine,CM,2026-09-25,2026-10-01,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:710,WO-01417,EQ-036,Pine,CM,2026-09-18,2026-09-24,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:712,WO-01421,EQ-999,Vale,PM,2026-02-30,2026-10-02,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:716,WO-01429,EQ-072,Pine,XX,2026-07-26,2026-07-28,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:720,WO-01437,EQ-017,Ridge,CM,2026-11-02,2026-11-08,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:721,WO-01439,EQ-079,Vale,CM,2026-10-10,2026-10-16,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:722,WO-01441,EQ-054,Pine,PM,2026-11-16,2026-11-22,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:724,WO-01445,EQ-016,Vale,XX,2026-07-10,2026-07-12,2,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:725,WO-01447,EQ-045,Pine,CM,2026-02-30,2026-09-06,9,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:728,WO-01453,EQ-072,Pine,CM,2026-07-11,2026-07-12,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:73,WO-00143,EQ-021,Pine,PM,2026-11-12,2026-11-14,8,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:730,WO-01457,EQ-021,Pine,PM,2026-09-15,2026-09-17,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:738,WO-01473,EQ-084,Pine,PM,2026-08-20,2026-08-26,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:742,WO-01481,EQ-077,Vale,CM,2026-08-27,2026-08-29,2,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:743,WO-01483,EQ-065,Ridge,CM,2026-10-05,2026-10-11,8,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:747,WO-01491,EQ-007,Pine,PM,2026-08-30,2026-09-01,6,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:750,WO-01497,EQ-008,Vale,PM,2026-08-04,2026-08-06,2,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:753,WO-01503,EQ-999,Pine,CM,2026-11-11,2026-11-11,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:758,WO-01513,EQ-048,Pine,CM,2026-08-24,2026-08-30,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:76,WO-00149,EQ-005,Ridge,CM,2026-11-20,2026-11-21,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:761,WO-01519,EQ-012,Pine,CM,2026-02-30,2026-07-19,7,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:764,WO-01525,EQ-048,Pine,CM,2026-08-29,2026-09-04,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:765,WO-01527,EQ-076,Vale,,2026-11-22,2026-11-24,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:771,WO-01539,EQ-062,Vale,PM,2026-09-04,2026-09-06,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:772,WO-01541,EQ-037,Vale,CM,2026-09-14,2026-09-20,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:775,WO-01547,EQ-014,Ridge,PM,2026-09-18,2026-09-24,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:776,WO-01549,EQ-011,Vale,XX,2026-08-25,2026-08-31,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:783,WO-01563,EQ-999,Vale,CM,2026-09-18,2026-09-19,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:786,WO-01569,EQ-074,Ridge,CM,2026-10-27,2026-10-28,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:788,WO-01573,EQ-071,Ridge,PM,2026-02-30,2026-11-07,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:791,X1579,EQ-003,Pine,CM,2026-09-19,2026-09-20,3,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:792,WO-01581,EQ-072,Vale,PM,2026-08-18,2026-08-20,8,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:795,WO-01587,EQ-078,Pine,CM,2026-08-05,2026-08-05,7,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:798,X1593,EQ-065,Ridge,,2026-10-23,2026-10-24,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:803,WO-01603,EQ-014,Ridge,CM,2026-02-30,2026-08-13,2,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:805,WO-01607,EQ-052,Vale,XX,2026-10-13,2026-05-01,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:809,WO-01615,EQ-034,Vale,XX,2026-11-03,2026-11-04,6,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:810,WO-01617,EQ-034,Vale,CM,2026-11-15,2026-11-17,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:813,WO-01623,EQ-053,Ridge,CM,2026-09-30,2026-10-06,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:815,WO-01627,EQ-054,Pine,CM,2026-09-29,2026-10-05,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:816,X1629,EQ-002,Ridge,CM,2026-07-13,2026-07-15,7,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:818,WO-01633,EQ-041,Ridge,CM,2026-09-25,2026-10-01,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:82,WO-00161,EQ-022,Vale,XX,2026-10-20,2026-10-26,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:821,WO-01639,EQ-014,Ridge,PM,2026-10-09,2026-10-11,n/a,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:822,WO-01641,EQ-044,Ridge,CM,2026-10-23,2026-10-29,4,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:831,WO-01659,EQ-034,Vale,CM,2026-02-30,2026-09-23,2,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:833,WO-01663,EQ-006,Pine,CM,2026-09-17,2026-09-17,6,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:840,WO-01677,EQ-024,Pine,XX,2026-11-05,2026-11-06,3,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:843,WO-01683,EQ-027,Pine,CM,2026-11-10,2026-11-10,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:847,WO-01691,EQ-999,Ridge,PM,2026-11-03,2026-11-03,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:849,WO-01695,EQ-999,Vale,CM,2026-07-16,2026-07-16,9,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:852,WO-01701,EQ-075,Vale,PM,2026-09-13,2026-09-15,3,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:855,WO-01707,EQ-029,Ridge,PM,2026-11-12,2026-11-13,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:857,WO-01711,EQ-029,Ridge,CM,2026-11-11,2026-11-17,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:859,WO-01715,EQ-044,Ridge,,2026-11-13,2026-11-13,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:860,WO-01717,EQ-057,Pine,CM,2026-08-11,2026-08-17,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:867,WO-01731,EQ-002,Ridge,PM,2026-08-31,2026-05-01,5,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:869,WO-01735,EQ-017,Ridge,PM,2026-09-03,2026-09-09,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:871,X1739,EQ-075,Pine,PM,2026-11-15,2026-11-16,6,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:879,WO-01755,EQ-048,Vale,PM,2026-11-17,2026-11-18,9,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:88,WO-00173,EQ-011,Ridge,CM,2026-02-30,2026-10-18,4,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:880,WO-01757,EQ-001,Vale,CM,2026-07-07,2026-07-13,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:881,WO-01759,EQ-004,Vale,PM,2026-08-15,2026-08-15,36,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:884,WO-01765,EQ-034,Vale,CM,2026-08-10,2026-08-12,4,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:885,WO-01767,EQ-058,Pine,PM,2026-08-16,2026-08-18,8,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:887,WO-01771,EQ-049,Pine,CM,2026-08-18,2026-08-18,2,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:889,WO-01775,EQ-009,Pine,CM,2026-11-22,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:890,WO-01777,EQ-999,Vale,,2026-02-30,2026-08-25,8,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:891,WO-01779,EQ-085,Vale,,2026-09-17,2026-09-17,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:893,WO-01783,EQ-009,Pine,CM,2026-07-20,2026-07-21,n/a,Hold,Field lead,Numeric,Enter numeric crew hours
+office.xlsx:899,WO-01795,EQ-055,Vale,CM,2026-10-16,2026-10-18,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:912,WO-01821,EQ-039,Pine,CM,2026-07-17,2026-07-19,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:916,WO-01829,EQ-069,Vale,CM,2026-07-14,2026-07-16,4,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:918,WO-01833,EQ-085,Vale,CM,2026-10-25,2026-05-01,4,Hold,Field lead,Sequence,Verify submission is on or after completion
+office.xlsx:919,WO-01835,EQ-033,Pine,CM,2026-09-01,2026-09-07,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:92,WO-00181,EQ-071,Ridge,PM,2026-10-19,2026-10-25,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:921,WO-01839,EQ-009,Vale,CM,2026-09-20,2026-09-22,4,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:923,WO-01843,EQ-069,Pine,CM,2026-02-30,2026-10-30,5,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:925,WO-01847,EQ-069,Pine,CM,2026-08-08,2026-08-14,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:93,WO-00183,EQ-025,Vale,PM,2026-10-29,2026-11-04,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:931,WO-01859,EQ-082,Vale,PM,2026-11-17,2026-11-23,6,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:933,WO-01863,EQ-008,Ridge,PM,2026-11-20,2026-11-21,36,Review,Field lead,Outlier,Confirm unusual labour against crew sheet
+office.xlsx:934,WO-01865,EQ-065,Vale,PM,2026-07-17,2026-07-17,5,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:935,WO-01867,EQ-067,Pine,PM,2026-09-19,2026-09-21,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:939,WO-01875,EQ-066,Pine,PM,2026-08-16,2026-08-22,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:94,WO-00185,EQ-087,Pine,,2026-09-04,2026-09-06,8,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:946,WO-01889,EQ-062,Vale,PM,2026-11-14,2026-11-15,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:948,WO-01893,EQ-010,Vale,CM,2026-09-30,2026-10-06,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:955,WO-01907,EQ-057,Pine,PM,2026-08-14,2026-08-20,5,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:958,WO-01913,EQ-068,Ridge,PM,2026-08-17,2026-08-23,2,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:961,WO-01919,EQ-064,Pine,CM,2026-07-07,2026-07-09,5,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:963,X1923,EQ-050,Ridge,PM,2026-09-08,2026-05-01,5,Hold,Planner,Identifier,Check order and asset codes
+office.xlsx:964,WO-01925,EQ-085,Vale,XX,2026-09-07,2026-09-09,5,Hold,Planner,Category,Map to an approved maintenance category
+office.xlsx:967,WO-01931,EQ-060,Pine,CM,2026-10-20,2026-10-26,7,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:968,WO-01933,EQ-071,Vale,PM,2026-07-08,2026-07-09,6,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:97,WO-00191,EQ-078,Pine,CM,2026-11-05,2026-11-11,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:974,WO-01945,EQ-025,Vale,PM,2026-02-30,2026-11-15,8,Hold,Field lead,Calendar,Confirm ISO dates against the ticket
+office.xlsx:978,WO-01953,EQ-020,Ridge,PM,2026-08-26,2026-09-01,3,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:980,WO-01957,EQ-025,Vale,CM,2026-10-21,2026-10-21,0,Hold,Field lead,Positive,Verify hours exceed zero
+office.xlsx:982,WO-01961,EQ-046,Vale,CM,2026-09-07,2026-09-09,7,Hold,Planner,Conflict,Compare versions and authorize one replacement
+office.xlsx:984,WO-01965,EQ-999,Pine,CM,2026-09-16,2026-05-01,3,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:985,WO-01967,EQ-045,Pine,PM,2026-11-01,2026-11-07,9,Review,Coordinator,Late,Review delayed handoff at shift change
+office.xlsx:987,WO-01971,EQ-008,Ridge,PM,2026-07-01,2026-07-02,5,Hold,Planner,Assignment,Resolve asset discrepancy with dispatch
+office.xlsx:99,WO-00195,EQ-062,Vale,PM,2026-09-12,2026-09-12,7,Hold,Asset steward,Location,Confirm site against equipment register
+office.xlsx:991,WO-01979,EQ-069,Pine,PM,2026-10-28,2026-11-03,2,Review,Coordinator,Late,Review delayed handoff at shift change
